@@ -64,9 +64,23 @@ export const resume = {
     { value: '4+', label: 'Years exp.' },
     { value: '2', label: 'Companies' },
     { value: '10+', label: 'Technologies' },
-    { value: '6', label: 'Live projects' },
+    { value: '7', label: 'Live projects' },
   ],
   projects: [
+    {
+      name: 'Hive Defense',
+      description: 'A 3D tower defense game on a procedurally generated hex island. Creatures land on three beaches and march on the Hive, and every tower you place blocks its hex, so you build the maze yourself. Height matters: towers on high ground see further, and terrain blocks line of sight. Deterministic fixed-step simulation with flow-field pathing, 12 waves, Hard and Endless modes, and a meta-progression workshop.',
+      github: 'https://github.com/FilipGadzo1/hive-defense',
+      live: 'https://hive-defense.vercel.app/',
+      language: 'JavaScript, three.js',
+      tech: ['three.js', 'JavaScript', 'Vite', 'Web Audio', 'Playwright', 'node:test'],
+      images: [
+        '/assets/hive-defense/main-menu.png',
+        '/assets/hive-defense/level-load.png',
+        '/assets/hive-defense/prebuild.png',
+        '/assets/hive-defense/wave-1.png',
+      ],
+    },
     {
       name: 'Skye',
       description: 'A weather app with animated illustrated backgrounds that shift with conditions and time of day. City search and geolocation, 24-hour and 7-day forecasts, air quality, UV and moon phase, plus an AI-generated daily summary.',

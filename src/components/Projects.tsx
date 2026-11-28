@@ -13,9 +13,11 @@ export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null)
 
   return (
-    <Section id="projects" className="bg-muted/40">
-      <SectionHeader number="05" title="Projects" subtitle="Personal projects built outside of work." />
-      <div ref={ref} className="grid md:grid-cols-2 gap-5">
+    <Section id="projects" className="bg-muted/40" containerClassName="max-w-[1600px]">
+      <div className="max-w-5xl mx-auto">
+        <SectionHeader number="05" title="Projects" subtitle="Personal projects built outside of work." />
+      </div>
+      <div ref={ref} className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
         {resume.projects.map((project, i) => (
           <motion.div
             key={project.name}

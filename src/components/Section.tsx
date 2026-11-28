@@ -6,9 +6,10 @@ interface SectionProps {
   id: string
   children: React.ReactNode
   className?: string
+  containerClassName?: string
 }
 
-export function Section({ id, children, className }: SectionProps) {
+export function Section({ id, children, className, containerClassName }: SectionProps) {
   const ref = useRef<HTMLElement>(null)
   const inView = useInView(ref, { once: true, margin: '-80px' })
 
@@ -18,7 +19,7 @@ export function Section({ id, children, className }: SectionProps) {
         initial={{ opacity: 0, y: 32 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-        className="max-w-5xl mx-auto"
+        className={cn('max-w-5xl mx-auto', containerClassName)}
       >
         {children}
       </motion.div>
